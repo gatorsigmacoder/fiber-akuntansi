@@ -1,0 +1,6 @@
+.env
+.vscode
+dev.env
+storage/*
+migrate.exe
+tmp
