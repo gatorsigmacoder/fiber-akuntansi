@@ -1,6 +1,7 @@
 .env
 .vscode
 dev.env
+prod.env
 storage/*
 migrate.exe
 tmp
